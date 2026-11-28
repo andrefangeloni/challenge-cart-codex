@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f7f6f2;
+  color: #22251e;
+  font: 1rem/1.5 system-ui, -apple-system, sans-serif;
+}
+
+button, input { font: inherit; }
+
+button:focus-visible, input:focus-visible, [tabindex]:focus-visible {
+  outline: 3px solid #325b3d;
+  outline-offset: 3px;
+}
+
+button { cursor: pointer; }
+button:disabled { cursor: default; }
